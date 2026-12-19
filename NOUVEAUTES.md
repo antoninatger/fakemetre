@@ -1,5 +1,17 @@
 # Nouveautés FakeMètre
 
+## Mise à jour, 19 décembre 2026 (une affirmation sur les cancers des agriculteurs)
+
+### ⚖️ « Les agriculteurs ont en moyenne plus de cancers que le reste de la population, à cause des pesticides. »
+
+Nouvelle affirmation nuancée au niveau Fact-Checker, en français et en anglais. Elle penche vers le faux : d'après la cohorte AGRICAN (plus de 180 000 participants, *Cancer Epidemiology*, 2017), le total des cancers n'est pas plus élevé chez les agriculteurs, parce qu'ils fument moins. Mais certains cancers le sont (myélome multiple, lymphomes, prostate, mélanome chez les femmes), et l'Inserm juge le lien avec les pesticides fortement présumé pour plusieurs d'entre eux (expertise collective de 2021).
+
+Quatre sources : la cohorte AGRICAN et l'Inserm (fiables), une publication militante qui invente un « deux fois plus », et une tribune de l'industrie qui tire de la moyenne une conclusion rassurante. Les deux sources peu fiables se trompent dans des sens opposés.
+
+Le niveau compte désormais 73 affirmations : 22 vraies, 25 fausses, 26 nuancées (14 qui penchent vers le vrai, 12 vers le faux).
+
+---
+
 ## Mise à jour, 12 novembre 2026 (Fact-Checker : « toujours Faux » ne paie plus)
 
 ### ⚖️ Dix affirmations nuancées penchent maintenant vers le vrai

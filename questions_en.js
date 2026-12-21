@@ -1467,7 +1467,7 @@ const QUESTIONS_PRO_EN=[
    enuan:"⚖️ ONGOING SCIENTIFIC DEBATE. The effect of antidepressants is real and documented, especially for severe depression. For mild to moderate depression, the difference from placebo exists but is smaller. How large must the gap be for a treatment to really help the patient? That is a real debate among experts.",
    src:[
     {em:"📊",n:"Cipriani meta-analysis, The Lancet (2018, 522 trials)",
-     url:"https://pubmed.ncbi.nlm.nih.gov/29248254/",
+     url:"https://pubmed.ncbi.nlm.nih.gov/29477251/",
      say:"\"Antidepressants are more effective than placebos for all tested levels of depression. The effect is statistically robust and clinically significant for severe forms.\"",
      g:true,fb:{tg:"522 clinical trials analyzed, that is titanic. The Lancet is one of the most rigorous medical journals. This result became authoritative in the debate.",dg:"This meta-analysis is the current reference. It does not close the entire debate, but it clearly shows a real effect beyond placebo."}},
     {em:"🔬",n:"Kirsch meta-analysis, PLOS Medicine (2008)",

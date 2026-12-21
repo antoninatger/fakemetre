@@ -1471,7 +1471,7 @@ const QUESTIONS_PRO=[
    enuan:"⚖️ DÉBAT SCIENTIFIQUE EN COURS. L'effet des antidépresseurs est réel et documenté, surtout pour les dépressions sévères. Pour les dépressions légères à modérées, la différence avec le placebo existe mais est plus faible. À partir de quel écart un traitement est-il vraiment utile au patient ? C'est un vrai débat entre experts.",
    src:[
     {em:"📊",n:"Méta-analyse Cipriani, The Lancet (2018, 522 essais)",studyJournal:"The Lancet",studyYear:"2018",studyAuthors:"Cipriani A. et al.",
-     url:"https://pubmed.ncbi.nlm.nih.gov/29248254/",
+     url:"https://pubmed.ncbi.nlm.nih.gov/29477251/",
      say:"« Les antidépresseurs sont plus efficaces que les placebos pour tous les niveaux de dépression testés. L'effet est statistiquement solide et cliniquement significatif pour les formes sévères. »",
      g:true,fb:{tg:"522 essais cliniques analysés, c'est titanesque. The Lancet est une des revues médicales les plus rigoureuses. Ce résultat a fait autorité dans le débat.",dg:"Cette méta-analyse est la référence actuelle. Elle ne clôt pas tout le débat, mais elle montre clairement un effet réel au-delà du placebo."}},
     {em:"🔬",n:"Méta-analyse Kirsch, PLOS Medicine (2008)",studyJournal:"PLOS Medicine",studyYear:"2008",studyAuthors:"Kirsch I. et al.",

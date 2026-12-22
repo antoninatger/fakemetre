@@ -1195,6 +1195,25 @@ const QUESTIONS_INTER=[
      say:"« Les vrais jumeaux ont exactement le même ADN. Donc forcément les mêmes empreintes, c'est logique ! »",
      g:false,fb:{tb:"Attention ! Le raisonnement a l'air logique, mais il oublie une étape : les empreintes ne dépendent pas que de l'ADN, elles dépendent aussi de ce qui se passe dans le ventre de la mère.",db:"Bien vu ! « C'est logique » n'est pas une preuve. Le raisonnement oubliait que l'ADN ne décide pas de tout."}},
   ]},
+  {s:"Un bébé peut téter et respirer en même temps.",t:false,
+   e:"C'est FAUX ! Chez l'adulte comme chez le nouveau-né, la respiration s'arrête un très court instant à chaque gorgée avalée. Le bébé enchaîne si vite tétée, déglutition et respiration qu'on croit qu'il fait tout à la fois, mais ce n'est pas le cas.",
+   src:[
+    {em:"🔬",n:"Clinical Anatomy, revue d'anatomie médicale",d:"Article de synthèse dans une revue à comité de lecture",studyJournal:"Clinical Anatomy",studyYear:"2022",studyAuthors:"Vilensky et al.",
+     say:"« Les données sont claires : le nouveau-né ne peut pas respirer et avaler en même temps. Il coordonne les deux à toute vitesse, avec une courte pause de la respiration à chaque déglutition. »",
+     g:true,fb:{tg:"Parfait ! Des anatomistes ont repris toutes les études sur la question. C'est la source la plus solide ici.",dg:"Dommage ! Une revue scientifique qui fait le point sur toutes les études, c'est exactement ce qu'il faut consulter."}},
+    {em:"🩺",n:"Orthophoniste spécialisée en alimentation du nourrisson",d:"Spécialiste de la succion et de la déglutition des bébés",
+     say:"« On observe le rythme tétée, déglutition, respiration chez tous les bébés. À chaque gorgée, la respiration s'interrompt une fraction de seconde. Quand ce rythme se dérègle, le bébé s'étouffe. »",
+     g:true,fb:{tg:"Excellent ! Elle observe des bébés qui tètent tous les jours, et elle explique le mécanisme.",dg:"Dommage ! Une spécialiste de la déglutition des bébés sait de quoi elle parle, et son explication est précise."},
+     expertTitle:'Orthophoniste',expertInstitution:"Service de néonatologie"},
+    {em:"📱",n:"Vidéo « Le saviez-vous ? » sur les bébés",d:"Vidéo virale très partagée, sans source citée",
+     noSearch:true,
+     say:"« Incroyable : les bébés peuvent boire et respirer en même temps ! Ils perdent ce super-pouvoir vers 6 mois. »",
+     g:false,fb:{tb:"Piégé(e) ! Cette idée a longtemps circulé, même dans des manuels. Mais les études récentes montrent que c'est faux.",db:"Bien joué ! Un « super-pouvoir » qui fait le tour des réseaux sans aucune source, ça mérite toujours une vérification."}},
+    {em:"💬",n:"Une maman sur un forum",d:"Témoignage personnel",forumUser:"maman_de_lea",forumName:"forum-parents.fr",forumDate:"il y a 2 ans",forumLikes:"48",
+     noSearch:true,
+     say:"« Mon fils tétait sans jamais s'arrêter de respirer, je l'ai bien vu. Donc oui, les bébés savent faire les deux. »",
+     g:false,fb:{tb:"Attention ! À l'œil nu, on ne peut pas voir une pause de respiration d'une fraction de seconde. Ce qu'on croit voir n'est pas une mesure.",db:"Bien vu ! Un témoignage ne suffit pas : la pause de respiration est trop courte pour être vue à l'œil nu."}},
+  ]},
 ];
 
 // ═══════════════════════════════════════════════

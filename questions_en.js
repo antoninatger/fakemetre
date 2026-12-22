@@ -1192,6 +1192,25 @@ const QUESTIONS_INTER_EN=[
      say:"Identical twins have exactly the same DNA. So they must have the same fingerprints, it's logical!",
      g:false,fb:{tb:"Careful! The reasoning sounds logical, but it skips a step: fingerprints don't depend only on DNA, they also depend on what happens in the womb.",db:"Good catch! \"It's logical\" is not proof. The reasoning forgot that DNA doesn't decide everything."}},
   ]},
+  {s:"A baby can suckle and breathe at the same time.",t:false,
+   e:"FALSE! In adults as in newborns, breathing stops for a very short moment at each swallow. Babies chain suckling, swallowing and breathing so fast that they seem to do it all at once, but they don't.",
+   src:[
+    {em:"🔬",n:"Clinical Anatomy, medical anatomy journal",d:"Review article in a peer-reviewed journal",studyJournal:"Clinical Anatomy",studyYear:"2022",studyAuthors:"Vilensky et al.",
+     say:"The evidence is clear: newborns cannot breathe and swallow at the same time. They coordinate both at high speed, with a short pause in breathing at each swallow.",
+     g:true,fb:{tg:"Perfect! Anatomists reviewed all the studies on the question. It's the strongest source here.",dg:"Too bad! A scientific journal reviewing all the studies is exactly what you should check."}},
+    {em:"🩺",n:"Speech therapist specialised in infant feeding",d:"Specialist in how babies suckle and swallow",
+     say:"We see the suckle, swallow, breathe rhythm in every baby. At each swallow, breathing stops for a split second. When that rhythm breaks down, the baby chokes.",
+     g:true,fb:{tg:"Excellent! She watches babies feed every day, and she explains the mechanism.",dg:"Too bad! A specialist in infant swallowing knows what she's talking about, and her explanation is precise."},
+     expertTitle:'Speech therapist',expertInstitution:'Neonatal unit'},
+    {em:"📱",n:"\"Did you know?\" video about babies",d:"Viral video, widely shared, no source given",
+     noSearch:true,
+     say:"Amazing: babies can drink and breathe at the same time! They lose this superpower around 6 months.",
+     g:false,fb:{tb:"Trapped! This idea circulated for a long time, even in textbooks. But recent studies show it's false.",db:"Well done! A \"superpower\" going round social media with no source always deserves a check."}},
+    {em:"💬",n:"A mum on a forum",d:"Personal testimony",forumUser:"leas_mum",forumName:"parents-forum.com",forumDate:"2 years ago",forumLikes:"48",
+     noSearch:true,
+     say:"My son fed without ever stopping breathing, I saw it. So yes, babies can do both.",
+     g:false,fb:{tb:"Careful! You can't see a split-second pause in breathing with the naked eye. What we think we see isn't a measurement.",db:"Good catch! A testimony isn't enough: the pause in breathing is too short to see with the naked eye."}},
+  ]},
 ];
 
 // ═══════════════════════════════════════════════

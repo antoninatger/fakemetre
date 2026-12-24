@@ -5,3 +5,5 @@ _*.py
 # Images générées par ChatGPT laissées en local mais hors dépôt
 images/ChatGPT Image*
 _sauvegarde-2026-10-01/
+# Documents de travail : jamais en ligne (dépôt public)
+*.docx
